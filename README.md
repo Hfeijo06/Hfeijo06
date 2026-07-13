@@ -6,7 +6,7 @@
 
 - 💻 Desenvolvedor focado em REACT/NEXT, NODE e TAILWIND.
 - 🎯 Sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
-- 🌐 Portfolio: em breve...
+- 🌐 Portfolio: [Portifolio](https://portifolio-henrique-feijos-projects.vercel.app/)
 
 ## 🛠️ Tecnologias que uso
 
